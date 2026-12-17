@@ -172,14 +172,14 @@ h1 .sharma{color:var(--red);text-shadow:.045em .045em 0 var(--haldi)}
 @media(max-width:520px){.portrait img{aspect-ratio:16/11}.portrait .stamp{bottom:56px}}
 
 /* rotating circular stamp: light outline stamp, ring text turns, centre stays put */
-.orbit-stamp{position:absolute;right:24px;top:-54px;width:126px;height:126px;z-index:10;pointer-events:none}
+.orbit-stamp{position:absolute;right:24px;top:-64px;width:152px;height:152px;z-index:10;pointer-events:none}
 .orbit-stamp svg{display:block;width:100%;height:100%}
 .orbit-ring{transform-box:fill-box;transform-origin:center;transform:rotate(23deg);
   animation:orbit-spin 24s linear infinite;will-change:transform}
 .orbit-stamp .ring-text{font-family:"Anton",sans-serif;font-size:12px;letter-spacing:1.5px;fill:#191510}
 .orbit-stamp .centre{font-family:"Anton",sans-serif;font-size:34px;fill:#b91f14}
 @keyframes orbit-spin{from{transform:rotate(23deg)}to{transform:rotate(383deg)}}
-@media(max-width:640px){.orbit-stamp{width:102px;height:102px;right:12px;top:-46px}.board-band{padding:9px 126px 9px 18px;font-size:.72rem}.rivet.tl,.rivet.tr{display:none}}
+@media(max-width:640px){.orbit-stamp{width:122px;height:122px;right:10px;top:-54px}.board-band{padding:9px 126px 9px 18px;font-size:.72rem}.rivet.tl,.rivet.tr{display:none}}
 
 /* ledger index card, pinned to the board */
 .index-card{background:#fff;border:2.5px solid #191510;border-radius:4px;padding:20px 22px 12px;position:relative;
@@ -472,17 +472,17 @@ img,video,svg{max-width:100%}
   <div class="hero">
     <div class="wrap">
       <div class="signboard" id="signboard">
-        <div class="orbit-stamp" aria-hidden="true">
-          <svg viewBox="0 0 120 120">
-            <defs><path id="orbit" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+        <div class="orbit-stamp" >
+          <svg viewBox="0 0 120 120" role="img" aria-label="Rishabh Sharma">
+            <defs><path id="orbit" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/><clipPath id="stamp-photo"><circle cx="60" cy="60" r="31"/></clipPath></defs>
             <circle cx="60" cy="60" r="57" fill="#fffdf4" fill-opacity=".66" stroke="#b91f14" stroke-width="2"/>
             <circle cx="60" cy="60" r="52.5" fill="none" stroke="#b91f14" stroke-width="1" opacity=".6"/>
             <g class="orbit-ring">
               <circle cx="60" cy="60" r="39" fill="none" stroke="#b91f14" stroke-width="1.2" stroke-dasharray="2.5 4" opacity=".55"/>
               <text class="ring-text"><textPath href="#orbit" textLength="281" lengthAdjust="spacingAndGlyphs">OPEN TO ROLES • FREELANCE • DEHRADUN •</textPath></text>
             </g>
-            <circle cx="60" cy="60" r="32" fill="#fffdf4" fill-opacity=".35" stroke="#b91f14" stroke-width="1.4"/>
-            <text class="centre" x="60" y="73" text-anchor="middle">R</text>
+            <image href="assets/headshot.jpg" x="29" y="29" width="62" height="62" preserveAspectRatio="xMidYMid slice" clip-path="url(#stamp-photo)"/>
+            <circle cx="60" cy="60" r="31.5" fill="none" stroke="#b91f14" stroke-width="2"/>
           </svg>
         </div>
         <div class="board-band">
@@ -508,11 +508,6 @@ img,video,svg{max-width:100%}
           </div>
 
           <div class="board-side">
-          <figure class="portrait">
-            <img src="assets/headshot.jpg" alt="Rishabh Sharma" width="800" height="800" loading="eager" fetchpriority="high" decoding="async">
-            <span class="stamp green" style="--rot:-8deg" aria-hidden="true">That&rsquo;s me</span>
-            <figcaption><span>Rishabh Sharma</span><span class="place">Dehradun, Uttarakhand</span></figcaption>
-          </figure>
 
           <nav class="index-card" aria-label="Projects and their status" data-hero>
             <h2>Index <span class="index-sub">Honest labels</span></h2>
